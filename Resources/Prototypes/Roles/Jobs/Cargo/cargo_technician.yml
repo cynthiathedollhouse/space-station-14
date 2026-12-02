@@ -12,6 +12,7 @@
   - Maintenance
   - Shuttle # Starlight
   extendedAccess:
+  #- Salvage - Starlight removal
   - Mining # Starlight
   - Mail # Starlight
   special:
